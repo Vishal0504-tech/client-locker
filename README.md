@@ -22,9 +22,10 @@ The application supports three roles:
 
 | Role | Email | Password |
 |---|---|---|
-| Partner | Add fictional demo email | Add demo password |
-| Staff | Add fictional demo email | Add demo password |
-| Client | Add fictional demo email | Add demo password |
+| Partner | partner1@clientlocker.com | Partner@123 |
+| Staff | staff1@clientlocker.com | Staff@123 |
+| Client | ramesh@example.com | Client@123 |
+| Auditor | auditor1@clientlocker.com | Auditor@123 |
 
 Only dedicated made-up demonstration accounts should be published here. Do not publish real user credentials or passwords.
 
